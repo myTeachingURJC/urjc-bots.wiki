@@ -8,7 +8,9 @@ Dentro de la [Intranet URJC](https://www.urjc.es/intranet-urjc) hay que acceder 
 
 ```
 obijuan@corellia:~/Develop/myTeachingURJC/urjc-bots$ bash convert_ods.sh 
-convert /home/obijuan/Develop/myTeachingURJC/urjc-bots/report.xls -> /home/obijuan/Develop/myTeachingURJC/urjc-bots/report.ods using filter : calc8
+convert /home/obijuan/Develop/myTeachingURJC/urjc-bots/report.xls -> 
+/home/obijuan/Develop/myTeachingURJC/urjc-bots/report.ods 
+using filter : calc8
 ```
 
 Se genera el fichero **listado_orig.ods**, que está en el formato de **libreoffice**
