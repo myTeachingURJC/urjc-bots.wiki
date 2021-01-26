@@ -11,6 +11,7 @@ obijuan@corellia:~/Develop/myTeachingURJC/urjc-bots$ bash convert_ods.sh
 convert /home/obijuan/Develop/myTeachingURJC/urjc-bots/report.xls -> 
 /home/obijuan/Develop/myTeachingURJC/urjc-bots/report.ods 
 using filter : calc8
+FICHERO GENERADO: listado_orig.ods
 ```
 
 Se genera el fichero **listado_orig.ods**, que está en el formato de **libreoffice**
