@@ -6,7 +6,7 @@ Dentro de la [Intranet URJC](https://www.urjc.es/intranet-urjc) hay que acceder 
 
 * Ejecutamos el script `convert_ods.sh`:
 
-```
+```bash
 obijuan@corellia:~/Develop/myTeachingURJC/urjc-bots$ bash convert_ods.sh 
 convert /home/obijuan/Develop/myTeachingURJC/urjc-bots/report.xls -> 
 /home/obijuan/Develop/myTeachingURJC/urjc-bots/report.ods 
