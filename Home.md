@@ -16,4 +16,18 @@ FICHERO GENERADO: listado_orig.ods
 
 Se genera el fichero **listado_orig.ods**, que está en el formato de **libreoffice**
 
+* Ejecutamos el script `list_gen.py`:
+
+```
+obijuan@corellia:~/Develop/myTeachingURJC/urjc-bots$ ./list_gen.py 
+1 1 yyyyyyyyy xxxxxxxxxxxxxx, xxxxxxxxx 
+2 3 yyyyyyyyy xxxxxxxxxxxxxx, xxxxxxxxx
+1 1 yyyyyyyyy xxxxxxxxxxxxxx, xxxxxxxxx
+[...]
+1 1 yyyyyyyyy xxxxxxxxxxxxxx, xxxxxxxxx
+Estudiantes Totales: 40
+
+Fichero de salida: listado-1.ods
+```
+Esto genera la hoja de calculo para libreoffice que contiene un estudiante por fila y con sólo la información que nos interesa (el resto se descarta)
 
