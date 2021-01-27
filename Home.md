@@ -29,5 +29,7 @@ Estudiantes Totales: 40
 
 Fichero de salida: listado-1.ods
 ```
-Esto genera la hoja de calculo para libreoffice que contiene un estudiante por fila y con sólo la información que nos interesa (el resto se descarta)
+Esto genera la hoja de calculo para libreoffice que contiene un estudiante por fila y con sólo la información que nos interesa (el resto se descarta). El fichero obtenido es **listado-1.ods**
+
+Este es ya el fichero que procesamos manualmente para añadir los apartados de las notas
 
