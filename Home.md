@@ -38,3 +38,6 @@ Este es ya el fichero que procesamos manualmente para añadir los apartados de l
 El estilo usado por defecto en las tablas es: **Simple Grid Rows**
 Sólo hay que **seleccionar** la tabla completa e ir a la opción **Format/Autoformat styles**
 
+## Chuleta de acciones comunes
+
+* **Ajuste óptimo de la anchura columnas**: Seleccionar la columna. Botón derecho. Optimal Width
