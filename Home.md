@@ -33,3 +33,8 @@ Esto genera la hoja de calculo para libreoffice que contiene un estudiante por f
 
 Este es ya el fichero que procesamos manualmente para añadir los apartados de las notas
 
+## Estilo tablas
+
+El estilo usado por defecto en las tablas es: **Simple Grid Rows**
+Sólo hay que **seleccionar** la tabla completa e ir a la opción **Format/Autoformat styles**
+
