@@ -41,3 +41,7 @@ Sólo hay que **seleccionar** la tabla completa e ir a la opción **Format/Autof
 ## Chuleta de acciones comunes
 
 * **Ajuste óptimo de la anchura columnas**: Seleccionar la columna. Botón derecho. Optimal Width
+
+## Descarga del listado de estudiantes desde Aula Virtual
+
+
